@@ -1,0 +1,282 @@
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* =================================
+   2. WEBSITE HEADER
+================================= */
+
+header {
+    background-color: #12345a;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo h2 {
+    font-size: 23px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #69d5c5;
+}
+
+/* =================================
+   3. WELCOME SECTION
+================================= */
+
+.hero {
+    background: linear-gradient(135deg, #12345a, #176b78);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 400px;
+    max-width: 90%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #167953;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-box button:hover {
+    background-color: #117e6d;
+}
+
+/* =================================
+   4. FEATURE CARDS
+================================= */
+
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 60px 6%;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    flex: 1 1 250px;
+    max-width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #566575;
+}
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.about {
+    background-color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.about h2 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #566575;
+}
+
+/* =================================
+   6. FOOTER
+================================= */
+
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* =================================
+   7. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .features {
+        padding: 35px 15px;
+    }
+}
+
+/* ==========================
+   LOGIN PAGE DESIGN
+========================== */
+
+.login-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+}
+
+.login-box h1 {
+    text-align: center;
+    color: #12345a;
+    margin-bottom: 10px;
+}
+
+.login-box > p {
+    text-align: center;
+    color: #667085;
+    margin-bottom: 25px;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-box label {
+    font-weight: bold;
+    color: #263445;
+}
+
+.login-box input,
+.login-box select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd4df;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-box button {
+    background: #12345a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.login-box button:hover {
+    background: #176b78;
+}
+
+.login-box .register-link {
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #176b78;
+    text-decoration: none;
+    font-weight: bold;
+}
